@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - 'KetansSpace-v0.3.0.zip'
 
 permissions:
   contents: read
