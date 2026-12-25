@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'KetansSpace-v0.3.0.zip'
+      - '.github/workflows/android-build.yml'
 
 permissions:
   contents: read
